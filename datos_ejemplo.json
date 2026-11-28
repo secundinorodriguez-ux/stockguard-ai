@@ -1,1 +1,12 @@
-
+[
+  { "sku": "REP-4501", "descripcion": "Rodamiento esférico SKF 22320 para chancadora", "stockActual": 4, "demandaDiaria": 1.5, "desviacionDemanda": 0.6, "leadTimeDias": 12, "costoUnitario": 480.00, "nivelServicio": 99 },
+  { "sku": "REP-4502", "descripcion": "Filtro hidráulico de alta presión Caterpillar", "stockActual": 28, "demandaDiaria": 3.2, "desviacionDemanda": 1.1, "leadTimeDias": 7, "costoUnitario": 95.50, "nivelServicio": 95 },
+  { "sku": "REP-4503", "descripcion": "Faja transportadora reforzada EP-500 (metro)", "stockActual": 190, "demandaDiaria": 6.0, "desviacionDemanda": 1.8, "leadTimeDias": 15, "costoUnitario": 140.00, "nivelServicio": 95 },
+  { "sku": "REP-4504", "descripcion": "Bomba sumergible de lodos 15 HP", "stockActual": 1, "demandaDiaria": 0.4, "desviacionDemanda": 0.25, "leadTimeDias": 20, "costoUnitario": 3250.00, "nivelServicio": 99 },
+  { "sku": "SUM-1102", "descripcion": "Aceite sintético ISO VG 220 (cilindro 55 gal)", "stockActual": 14, "demandaDiaria": 1.2, "desviacionDemanda": 0.4, "leadTimeDias": 5, "costoUnitario": 620.00, "nivelServicio": 95 },
+  { "sku": "SUM-1108", "descripcion": "Reactivo floculante aniónico bolsa 25 kg", "stockActual": 95, "demandaDiaria": 8.5, "desviacionDemanda": 2.4, "leadTimeDias": 10, "costoUnitario": 112.00, "nivelServicio": 99 },
+  { "sku": "EPP-8010", "descripcion": "Respirador media cara silicona + filtros P100", "stockActual": 110, "demandaDiaria": 4.0, "desviacionDemanda": 1.0, "leadTimeDias": 6, "costoUnitario": 42.00, "nivelServicio": 90 },
+  { "sku": "EPP-8025", "descripcion": "Botín de seguridad dieléctrico puntera composite", "stockActual": 22, "demandaDiaria": 2.5, "desviacionDemanda": 0.9, "leadTimeDias": 9, "costoUnitario": 78.00, "nivelServicio": 95 },
+  { "sku": "REP-4519", "descripcion": "Sensor inductivo de proximidad IP68 Siemens", "stockActual": 3, "demandaDiaria": 0.8, "desviacionDemanda": 0.35, "leadTimeDias": 14, "costoUnitario": 210.00, "nivelServicio": 99 },
+  { "sku": "SUM-1140", "descripcion": "Electrodo revestido E7018 1/8 caja 20 kg", "stockActual": 64, "demandaDiaria": 3.0, "desviacionDemanda": 0.7, "leadTimeDias": 5, "costoUnitario": 68.00, "nivelServicio": 90 }
+]
